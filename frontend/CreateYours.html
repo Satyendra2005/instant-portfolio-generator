@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Your CV</title>
+    <link rel="stylesheet" href="CreateYoursstyle.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="CreateYoursstyle.css"
+    />
+  </head>
+  <body>
+    <header>Create Your CV</header>
+    <main>
+      <!-- Form -->
+      <div class="form-container">
+        <h2>Enter Your Details</h2>
+        <div class="form-group">
+          <label>Full Name</label><input type="text" id="name" />
+        </div>
+        <div class="form-group">
+          <label>Email</label><input type="email" id="email" />
+        </div>
+        <div class="form-group">
+          <label>Phone</label><input type="text" id="phone" />
+        </div>
+        <div class="form-group">
+          <label>Address / Location</label><input type="text" id="address" />
+        </div>
+        <div class="form-group">
+          <label>LinkedIn / GitHub</label><input type="text" id="linkedin" />
+        </div>
+        <div class="form-group">
+          <label>Career Objective</label><textarea id="objective"></textarea>
+        </div>
+
+        <h2>Education</h2>
+        <div id="education-section">
+          <div class="form-group">
+            <input
+              type="text"
+              placeholder="Degree, University, Year, Marks/CGPA"
+              class="education-input"
+            />
+          </div>
+        </div>
+        <button type="button" onclick="addEducation()">
+          + Add More Education
+        </button>
+
+        <h2>Technical Skills</h2>
+        <div class="form-group">
+          <textarea id="skills" placeholder="List your skills"></textarea>
+        </div>
+
+        <h2>Projects / Experience</h2>
+        <div id="projects-section">
+          <div class="form-group">
+            <input
+              type="text"
+              placeholder="Title, Description, Duration, Role"
+              class="project-input"
+            />
+          </div>
+        </div>
+        <button type="button" onclick="addProject()">
+          + Add More Projects
+        </button>
+
+        <h2>Achievements / Certifications</h2>
+        <div id="achievements-section">
+          <div class="form-group">
+            <input
+              type="text"
+              placeholder="Achievement / Certification"
+              class="achievement-input"
+            />
+          </div>
+        </div>
+        <button type="button" onclick="addAchievement()">+ Add More</button>
+
+        <div>
+          <button onclick="showPreview()">Show Preview</button>
+          <button onclick="downloadPDF()">Download PDF</button>
+        </div>
+      </div>
+
+      <!-- Preview -->
+      <div class="preview-container" id="preview">
+        <div class="cv-header">
+          <h1 id="preview-name">Your Name</h1>
+          <p id="preview-contact">Email | Phone | Address | LinkedIn</p>
+        </div>
+        <div class="cv-section">
+          <h3>Career Objective</h3>
+          <p id="preview-objective"></p>
+        </div>
+        <div class="cv-section">
+          <h3>Education</h3>
+          <ul id="preview-education"></ul>
+        </div>
+        <div class="cv-section">
+          <h3>Technical Skills</h3>
+          <p id="preview-skills"></p>
+        </div>
+        <div class="cv-section">
+          <h3>Projects / Experience</h3>
+          <ul id="preview-projects"></ul>
+        </div>
+        <div class="cv-section">
+          <h3>Achievements / Certifications</h3>
+          <ul id="preview-achievements"></ul>
+        </div>
+      </div>
+    </main>
+
+    <script src="CreateYoursscript.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  </body>
+</html>
